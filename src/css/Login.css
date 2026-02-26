@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #7e7eb4, #4682B4);
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-form {
+    background: #fff5eedc;
+    padding: 40px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #194970;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #fff5eedc;
+    outline: none;
+    background-color: #6d8ef0d3;
+    color: black;
+}
+
+.butl {
+    display: flex;
+    width: 30%;
+    margin: auto;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #D8BFD8;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    justify-content: center;
+    text-align: center;
+}
+
+.butl:hover {
+    background-color: #9370D8;
+}
+.error-message {
+  background: linear-gradient(90deg, #ff4d4d, #ff1a1a);
+  color: white;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(255, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,39 @@
+.carro-header {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.card-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.carro-card {
+    text-decoration: none;
+    width: 250px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.66);
+    border: 2px solid transparent;
+}
+
+.carro-card:hover {
+    transform: scale(1.05);
+}
+
+.card-red {
+    border-color: #990909;
+}
+
+.card-blue {
+    border-color: #020485;
+}
+
+.icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
